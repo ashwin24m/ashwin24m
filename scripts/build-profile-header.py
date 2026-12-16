@@ -119,10 +119,10 @@ header = f'''<svg xmlns="{NS}" width="1200" height="420" viewBox="0 0 1200 420" 
 <text x="616" y="51" fill="#3E5B35" font-family="monospace" font-size="10" letter-spacing="2">GITHUB CONTRIBUTIONS / LAST 12 MONTHS</text>
 <!-- The graph runs diagonally through the panel; metric tiles occupy its unused corners. -->
 <svg x="612" y="76" width="530" height="286" viewBox="0 120 1280 730" preserveAspectRatio="xMidYMid meet">{graph_xml}</svg>
-{metric(614, 78, "YEAR TOTAL", stats["total"], "contributions", "#77A84B")}
+{metric(900, 78, "YEAR TOTAL", stats["total"], "contributions", "#77A84B")}
 {metric(1028, 78, "BUSIEST DAY", stats["busiest"], stats["busiest_date"], "#2F8B45")}
 {metric(614, 296, "LONGEST STREAK", stats["longest"], "days", "#8D7BFF")}
-{metric(1028, 296, "CURRENT STREAK", stats["current"], "days", "#FF795B")}
+{metric(742, 296, "CURRENT STREAK", stats["current"], "days", "#FF795B")}
 </svg>'''
 OUTPUT.write_text(header, encoding="utf-8")
 print(f"Updated {OUTPUT}")
