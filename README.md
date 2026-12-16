@@ -2,16 +2,7 @@
 
 <div align="center">
 
-<table>
-<tr>
-<td width="60%" valign="middle" align="left">
-<img src="assets/header.svg?v=20261216c" width="100%" alt="Ashwin — software engineer" />
-</td>
-<td width="40%" valign="middle" align="center">
-<img src="profile-3d-contrib/profile-season-animate.svg" width="100%" alt="Animated 3D GitHub contribution graph" />
-</td>
-</tr>
-</table>
+<img src="assets/header.svg?v=20261216d" width="100%" alt="Ashwin — software engineer with animated 3D GitHub contribution graph" />
 
 
 [![GitHub](https://img.shields.io/badge/GitHub-ashwin24m-3457D5?style=flat-square&logo=github&logoColor=ffffff)](https://github.com/ashwin24m)
