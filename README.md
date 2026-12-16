@@ -4,7 +4,6 @@
 
 <img src="assets/header.svg" width="100%" alt="Ashwin — software engineer" />
 
-<img src="./profile-3d-contrib/profile-season-animate.svg" width="100%" alt="Animated 3D GitHub contribution calendar, refreshed daily" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-ashwin24m-3457D5?style=flat-square&logo=github&logoColor=ffffff)](https://github.com/ashwin24m)
 ![Profile views](https://komarev.com/ghpvc/?username=ashwin24m&style=flat-square&color=FF704F&label=PROFILE+VIEWS)
