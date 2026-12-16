@@ -98,7 +98,7 @@ An interactive playground for web experiments and visual explorations.
 
 </div>
 
-## 04 - GitHub activity
+## GitHub activity
 
 <div align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=ashwin24m&show_icons=true&hide_border=true&bg_color=171D2B&title_color=C6F36B&text_color=B8C0D0&icon_color=FF795B&ring_color=8D7BFF" alt="GitHub statistics" />
