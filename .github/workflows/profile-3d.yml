@@ -21,11 +21,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Commit generated graph
+      - name: Build unified profile header
+        run: python scripts/build-profile-header.py
+
+      - name: Commit generated graph and header
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add profile-3d-contrib/
-          if git commit -m "chore: refresh 3D contribution graph"; then
+          git add profile-3d-contrib/ assets/header.svg
+          if git commit -m "chore: refresh 3D contribution header"; then
             git push
           fi
