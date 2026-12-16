@@ -22,50 +22,54 @@ I like understanding how systems work, making useful things, and occasionally ex
 
 ## Things I've built
 
-A few personal projects and technical experiments.
+A selection of things I've created.
 
+<div align="center">
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ashwin24m/pdf_tools"><img src="assets/project-pdf.svg" width="100%" alt="PDF Tools project card" /></a>
+<td width="50%" align="center" valign="middle">
 
-**PDF Tools** · [Source ↗](https://github.com/ashwin24m/pdf_tools)
+### PhotoBox
 
-A Python toolkit and FastAPI service for PDF conversion, compression, protection and OCR workflows.
+Private event photo sharing. Create galleries and collect photos from guests.
 
-Python · FastAPI · Tesseract
+[Visit PhotoBox ↗](https://photobox.shadowlab.online)
+
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/ashwin24m/ai-lead-agent"><img src="assets/project-agent.svg" width="100%" alt="AI Lead Agent project card" /></a>
+<td width="50%" align="center" valign="middle">
 
-**AI Lead Conversion Agent** · [Source ↗](https://github.com/ashwin24m/ai-lead-agent)
+### PDF Tools
 
-An API-first agent exploring lead qualification, context-aware responses, scoring and automated follow-ups.
+A toolkit for PDF conversion, compression, protection and OCR.
 
-Python · FastAPI · LLM APIs
+[View PDF Tools ↗](https://github.com/ashwin24m/pdf_tools)
+
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ashwin24m/uigen"><img src="assets/project-uigen.svg" width="100%" alt="UIGen project card" /></a>
+<td width="50%" align="center" valign="middle">
 
-**UIGen** · [Source ↗](https://github.com/ashwin24m/uigen)
+### Arivu AI
 
-An AI-powered React component generator with live preview, code editing and export.
+A student learning assistant for lesson-related questions in Kannada and English.
 
-Next.js · React · TypeScript · Claude
+[Visit Arivu AI ↗](https://arivu.shadowlab.online)
+
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/ashwin24m/codrops-cinematic-scroll-animations"><img src="assets/project-motion.svg" width="100%" alt="Cinematic Scroll Study project card" /></a>
+<td width="50%" align="center" valign="middle">
 
-**Cinematic Scroll Study** · [Source ↗](https://github.com/ashwin24m/codrops-cinematic-scroll-animations)
+### ShadowLab Lab
 
-A learning / reference implementation exploring GSAP, WebGL, Three.js and immersive scroll-driven scenes.
+An interactive playground for web experiments and visual explorations.
 
-GSAP · WebGL · Three.js
+[Visit ShadowLab Lab ↗](https://lab.shadowlab.online)
+
 </td>
 </tr>
 </table>
+
+**[Explore more builds →](https://shadowlab.online/websites)**
+</div>
 
 ## My toolkit
 
