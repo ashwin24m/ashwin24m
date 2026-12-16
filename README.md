@@ -4,8 +4,8 @@
 
 <img src="assets/header.svg" width="100%" alt="Ashwin — software engineer" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-ashwin24m-101810?style=flat-square&logo=github&logoColor=c8f7d4)](https://github.com/ashwin24m)
-![Profile views](https://komarev.com/ghpvc/?username=ashwin24m&style=flat-square&color=183d28&label=PROFILE+VIEWS)
+[![GitHub](https://img.shields.io/badge/GitHub-ashwin24m-3457D5?style=flat-square&logo=github&logoColor=ffffff)](https://github.com/ashwin24m)
+![Profile views](https://komarev.com/ghpvc/?username=ashwin24m&style=flat-square&color=FF704F&label=PROFILE+VIEWS)
 
 </div>
 
@@ -85,34 +85,34 @@ GSAP · WebGL · Three.js
 
 **LANGUAGES & BACKEND**
 
-![C#](https://img.shields.io/badge/C%23-101810?style=for-the-badge&logo=csharp&logoColor=9debb3)
-![.NET](https://img.shields.io/badge/.NET-101810?style=for-the-badge&logo=dotnet&logoColor=9debb3)
-![SQL Server](https://img.shields.io/badge/SQL_Server-101810?style=for-the-badge&logo=microsoftsqlserver&logoColor=9debb3)
-![Python](https://img.shields.io/badge/Python-101810?style=for-the-badge&logo=python&logoColor=9debb3)
+![C#](https://img.shields.io/badge/C%23-3457D5?style=for-the-badge&logo=csharp&logoColor=ffffff)
+![.NET](https://img.shields.io/badge/.NET-3457D5?style=for-the-badge&logo=dotnet&logoColor=ffffff)
+![SQL Server](https://img.shields.io/badge/SQL_Server-3457D5?style=for-the-badge&logo=microsoftsqlserver&logoColor=ffffff)
+![Python](https://img.shields.io/badge/Python-3457D5?style=for-the-badge&logo=python&logoColor=ffffff)
 
 **WEB DEVELOPMENT**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-101810?style=for-the-badge&logo=typescript&logoColor=9debb3)
-![React](https://img.shields.io/badge/React-101810?style=for-the-badge&logo=react&logoColor=9debb3)
-![Next.js](https://img.shields.io/badge/Next.js-101810?style=for-the-badge&logo=nextdotjs&logoColor=9debb3)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-101810?style=for-the-badge&logo=tailwindcss&logoColor=9debb3)
+![TypeScript](https://img.shields.io/badge/TypeScript-3457D5?style=for-the-badge&logo=typescript&logoColor=ffffff)
+![React](https://img.shields.io/badge/React-3457D5?style=for-the-badge&logo=react&logoColor=ffffff)
+![Next.js](https://img.shields.io/badge/Next.js-3457D5?style=for-the-badge&logo=nextdotjs&logoColor=ffffff)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-3457D5?style=for-the-badge&logo=tailwindcss&logoColor=ffffff)
 
 **DATABASE, TOOLS & PLATFORMS**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-101810?style=for-the-badge&logo=postgresql&logoColor=9debb3)
-![Supabase](https://img.shields.io/badge/Supabase-101810?style=for-the-badge&logo=supabase&logoColor=9debb3)
-![Git](https://img.shields.io/badge/Git-101810?style=for-the-badge&logo=git&logoColor=9debb3)
-![Vercel](https://img.shields.io/badge/Vercel-101810?style=for-the-badge&logo=vercel&logoColor=9debb3)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3457D5?style=for-the-badge&logo=postgresql&logoColor=ffffff)
+![Supabase](https://img.shields.io/badge/Supabase-3457D5?style=for-the-badge&logo=supabase&logoColor=ffffff)
+![Git](https://img.shields.io/badge/Git-3457D5?style=for-the-badge&logo=git&logoColor=ffffff)
+![Vercel](https://img.shields.io/badge/Vercel-3457D5?style=for-the-badge&logo=vercel&logoColor=ffffff)
 
 </div>
 
 ## GitHub activity
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ashwin24m&show_icons=true&hide_border=true&bg_color=070b08&title_color=a5f3bd&text_color=c8d2ca&icon_color=7bd99b&ring_color=a5f3bd" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashwin24m&layout=compact&hide_border=true&bg_color=070b08&title_color=a5f3bd&text_color=c8d2ca" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ashwin24m&show_icons=true&hide_border=true&bg_color=FFF8EC&title_color=3457D5&text_color=55566A&icon_color=FF704F&ring_color=3457D5" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashwin24m&layout=compact&hide_border=true&bg_color=FFF8EC&title_color=3457D5&text_color=55566A" alt="Most used languages" />
 <br/>
-<img src="https://streak-stats.demolab.com?user=ashwin24m&hide_border=true&background=070b08&ring=a5f3bd&fire=7bd99b&currStreakLabel=a5f3bd&sideLabels=c8d2ca&currStreakNum=e9f4eb&sideNums=e9f4eb&dates=77827a" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=ashwin24m&hide_border=true&background=FFF8EC&ring=3457D5&fire=FF704F&currStreakLabel=3457D5&sideLabels=55566A&currStreakNum=20243A&sideNums=20243A&dates=777386" alt="GitHub contribution streak" />
 </div>
 
 ---
