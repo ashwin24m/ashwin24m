@@ -1,8 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" role="img" aria-labelledby="t d">
-<title id="t">Ashwin — software engineer</title><desc id="d">Bold personal developer banner with expressive typography and a small code-editor motif.</desc>
+<title id="t">Ashwin — software engineer</title>
+<desc id="d">Personal developer banner with bold typography and a vivid cobalt and orange accent palette.</desc>
 <rect width="1000" height="310" rx="6" fill="#F7F4EA"/>
-<rect x="0" y="0" width="18" height="310" fill="#284BFF"/>
-<rect x="18" y="0" width="982" height="10" fill="#FF5630"/>
-<g font-family="Arial,sans-serif"><text x="65" y="55" fill="#284BFF" font-size="13" font-weight="700" letter-spacing="3">HELLO, I'M</text><text x="59" y="157" fill="#171923" font-family="Georgia,serif" font-size="94" font-weight="700" letter-spacing="-5">Ashwin.</text><text x="65" y="205" fill="#FF5630" font-size="21" font-weight="700" letter-spacing="2">SOFTWARE ENGINEER</text><text x="65" y="244" fill="#55596A" font-size="14" letter-spacing="1">C# / .NET · SQL SERVER · WEB DEVELOPMENT</text></g>
-<g transform="translate(650 70)"><rect width="285" height="172" rx="8" fill="#20243A"/><path d="M0 30H285" stroke="#454A60"/><circle cx="17" cy="15" r="4" fill="#FF5630"/><circle cx="32" cy="15" r="4" fill="#FFD447"/><circle cx="47" cy="15" r="4" fill="#2ED47A"/><text x="18" y="58" fill="#9AA3C4" font-family="monospace" font-size="10">Program.cs</text><text x="18" y="88" fill="#FFD447" font-family="monospace" font-size="13">var</text><text x="48" y="88" fill="#FFFFFF" font-family="monospace" font-size="13">idea =</text><text x="103" y="88" fill="#5CE0A0" font-family="monospace" font-size="13">"build";</text><text x="18" y="116" fill="#FF8A70" font-family="monospace" font-size="13">while</text><text x="61" y="116" fill="#FFFFFF" font-family="monospace" font-size="13">(curious)</text><text x="18" y="144" fill="#FFFFFF" font-family="monospace" font-size="13">{ learn(); build(); }</text></g>
-<path d="M65 272H935" stroke="#D8D4C9"/><text x="935" y="291" text-anchor="end" fill="#6C7080" font-family="monospace" font-size="10" letter-spacing="1">PERSONAL PROFILE / INDIA</text></svg>
+<rect width="18" height="310" fill="#284BFF"/>
+<rect x="18" width="982" height="10" fill="#FF5630"/>
+<g font-family="Arial,sans-serif">
+  <text x="65" y="66" fill="#284BFF" font-size="13" font-weight="700" letter-spacing="3">HELLO, I'M</text>
+  <text x="59" y="174" fill="#171923" font-family="Georgia,serif" font-size="104" font-weight="700" letter-spacing="-5">Ashwin.</text>
+  <text x="65" y="222" fill="#FF5630" font-size="21" font-weight="700" letter-spacing="2">SOFTWARE ENGINEER</text>
+  <text x="65" y="263" fill="#55596A" font-size="14" letter-spacing="1">C# / .NET  ·  SQL SERVER  ·  WEB DEVELOPMENT</text>
+</g>
+<path d="M65 284H935" stroke="#D8D4C9"/>
+<text x="935" y="300" text-anchor="end" fill="#6C7080" font-family="monospace" font-size="10" letter-spacing="1">PERSONAL PROFILE / INDIA</text>
+</svg>
