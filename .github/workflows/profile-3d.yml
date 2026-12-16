@@ -26,6 +26,9 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
 
       - name: Build unified profile header
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
         run: python scripts/build-profile-header.py
 
       - name: Commit generated graph and header
