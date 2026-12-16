@@ -10,6 +10,7 @@
 </p>
 </div>
 
+
 ## About me
 
 I'm Ashwin, a software engineer. My day-to-day focus is **C# / .NET and Microsoft SQL Server**. Outside that, I build web applications, APIs and small AI-powered tools to learn by shipping.
