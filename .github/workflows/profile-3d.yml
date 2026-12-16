@@ -1,6 +1,10 @@
 name: GitHub Profile 3D Contributions
 
 on:
+  push:
+    paths:
+      - ".github/workflows/profile-3d.yml"
+      - "scripts/build-profile-header.py"
   schedule:
     - cron: "0 18 * * *"
   workflow_dispatch:
