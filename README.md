@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/header.svg?v=20261216e" width="100%" alt="Ashwin — software engineer with animated 3D GitHub contribution graph" />
+<img src="assets/header.svg?v=20261216e" width="100%" alt="Ashwin with animated 3D GitHub contribution graph" />
 
 <p>
 <a href="https://github.com/ashwin24m"><img src="https://img.shields.io/badge/GITHUB-ashwin24m-252D40?style=for-the-badge&logo=github&logoColor=C6F36B" /></a>
@@ -10,17 +10,17 @@
 </p>
 </div>
 
-## 01 — A little about me
+## About me
 
-I'm Ashwin, a software engineer from India. My day-to-day focus is **C# / .NET and Microsoft SQL Server**. Outside that, I build web applications, APIs and small AI-powered tools to learn by shipping.
+I'm Ashwin, a software engineer. My day-to-day focus is **C# / .NET and Microsoft SQL Server**. Outside that, I build web applications, APIs and small AI-powered tools to learn by shipping.
 
-I like understanding how systems work, making useful things, and occasionally exploring the visual side of the web through interaction and motion.
+I like understanding how systems work, making useful things, and occasionally exploring the visual side of the web through interaction, motion and physics.
 
 <div align="center">
 <img src="assets/field.svg" width="100%" alt="Current interests: systems and data, web applications, AI and APIs, motion and visuals" />
 </div>
 
-## 02 — Things I've built
+## Things I've built
 
 A few personal projects and technical experiments.
 
@@ -67,7 +67,7 @@ GSAP · WebGL · Three.js
 </tr>
 </table>
 
-## 03 — My toolkit
+## My toolkit
 
 <div align="center">
 
@@ -94,7 +94,7 @@ GSAP · WebGL · Three.js
 
 </div>
 
-## 04 — GitHub activity
+## 04 - GitHub activity
 
 <div align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=ashwin24m&show_icons=true&hide_border=true&bg_color=171D2B&title_color=C6F36B&text_color=B8C0D0&icon_color=FF795B&ring_color=8D7BFF" alt="GitHub statistics" />
@@ -107,8 +107,6 @@ GSAP · WebGL · Three.js
 
 <div align="center">
 
-**Thanks for stopping by.**
-
-<img src="assets/footer.svg" width="100%" alt="Ashwin — software engineer" />
+<img src="assets/footer.svg" width="100%" alt="Ashwin" />
 
 </div>
