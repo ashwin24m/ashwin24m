@@ -1,48 +1,32 @@
+<!-- Personal GitHub profile -->
+
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Ashwin — engineer, independent builder, curious by design" />
+<img src="assets/header.svg" width="100%" alt="Ashwin — software engineer" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-ashwin24m-101810?style=flat-square&logo=github&logoColor=c8f7d4)](https://github.com/ashwin24m)
-[![ShadowLab](https://img.shields.io/badge/BUILDING-SHADOWLAB-101810?style=flat-square&logo=vercel&logoColor=c8f7d4)](https://shadowlab.online)
-![Profile views](https://komarev.com/ghpvc/?username=ashwin24m&style=flat-square&color=183d28&label=VISITORS)
+![Profile views](https://komarev.com/ghpvc/?username=ashwin24m&style=flat-square&color=183d28&label=PROFILE+VIEWS)
 
 </div>
 
----
+## About me
 
-<table>
-<tr><td width="58%" valign="top">
+Hi, I'm Ashwin — a software engineer from India.
 
-### / THE PERSON
+I work mainly with **C# / .NET and Microsoft SQL Server**, and I enjoy building practical software, exploring modern web technologies, and learning how things work under the hood.
 
-I'm a software engineer who enjoys turning practical problems into useful software.
-
-My day-to-day foundation is **C# / .NET and SQL Server**. Outside work, I explore modern web development, APIs, AI-assisted workflows and small products that can grow into independent businesses.
-
-I care about the details: dependable systems, thoughtful interfaces and ideas that make someone's work a little easier.
-
-</td><td width="42%" valign="top">
-
-### / CURRENT FREQUENCIES
-
-- Building products under **ShadowLab**
-- Exploring AI agents and automation
-- Creating tools around real workflows
-- Experimenting with motion and interface design
-
-**Based in:** India  
-**Mindset:** Learn → Build → Refine
-
-</td></tr>
-</table>
+- Currently working as a software engineer.
+- Interested in backend development, web applications, APIs, AI and automation.
+- I enjoy experimenting with UI interactions, animations and new technologies.
+- Outside work, I build small projects to learn, solve problems and explore ideas.
 
 <div align="center">
-<img src="assets/field.svg" width="100%" alt="A visual field of engineering, product building, automation and creative development" />
+<img src="assets/field.svg" width="100%" alt="Areas I explore: software engineering, web development, APIs and automation, and visual experiments" />
 </div>
 
-## / SELECTED WORK
+## Projects
 
-A few things from the workbench. Each project is an experiment in making a useful idea real.
+A selection of personal projects and experiments.
 
 <table>
 <tr>
@@ -95,25 +79,25 @@ GSAP · WebGL · Three.js
 </tr>
 </table>
 
-## / THE TOOLBOX
+## Technologies
 
 <div align="center">
 
-**CORE ENGINEERING**
+**LANGUAGES & BACKEND**
 
 ![C#](https://img.shields.io/badge/C%23-101810?style=for-the-badge&logo=csharp&logoColor=9debb3)
 ![.NET](https://img.shields.io/badge/.NET-101810?style=for-the-badge&logo=dotnet&logoColor=9debb3)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-101810?style=for-the-badge&logo=microsoftsqlserver&logoColor=9debb3)
 ![Python](https://img.shields.io/badge/Python-101810?style=for-the-badge&logo=python&logoColor=9debb3)
 
-**WEB & PRODUCT**
+**WEB DEVELOPMENT**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-101810?style=for-the-badge&logo=typescript&logoColor=9debb3)
 ![React](https://img.shields.io/badge/React-101810?style=for-the-badge&logo=react&logoColor=9debb3)
 ![Next.js](https://img.shields.io/badge/Next.js-101810?style=for-the-badge&logo=nextdotjs&logoColor=9debb3)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-101810?style=for-the-badge&logo=tailwindcss&logoColor=9debb3)
 
-**DATA, CLOUD & WORKFLOW**
+**DATABASE, TOOLS & PLATFORMS**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-101810?style=for-the-badge&logo=postgresql&logoColor=9debb3)
 ![Supabase](https://img.shields.io/badge/Supabase-101810?style=for-the-badge&logo=supabase&logoColor=9debb3)
@@ -122,7 +106,7 @@ GSAP · WebGL · Three.js
 
 </div>
 
-## / GITHUB ACTIVITY
+## GitHub activity
 
 <div align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=ashwin24m&show_icons=true&hide_border=true&bg_color=070b08&title_color=a5f3bd&text_color=c8d2ca&icon_color=7bd99b&ring_color=a5f3bd" alt="GitHub statistics" />
@@ -135,12 +119,10 @@ GSAP · WebGL · Three.js
 
 <div align="center">
 
-### / KEEP MAKING THINGS THAT MATTER.
+**Thanks for visiting my profile.**
 
-*Curiosity is a renewable resource.*
+[GitHub](https://github.com/ashwin24m)
 
-[GitHub](https://github.com/ashwin24m) · [ShadowLab](https://shadowlab.online)
-
-<img src="assets/footer.svg" width="100%" alt="Ashwin — end of transmission" />
+<img src="assets/footer.svg" width="100%" alt="Ashwin — software engineer" />
 
 </div>
