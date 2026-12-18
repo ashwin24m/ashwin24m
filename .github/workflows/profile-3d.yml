@@ -12,6 +12,11 @@ on:
 permissions:
   contents: write
 
+# Prevent overlapping refresh runs from racing to push generated files.
+concurrency:
+  group: profile-3d-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -37,5 +42,8 @@ jobs:
           git config user.email github-actions@github.com
           git add profile-3d-contrib/ assets/header.svg
           if git commit -m "chore: refresh 3D contribution header"; then
-            git push
+            # Rebase the generated commit onto the latest main before pushing.
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           fi
