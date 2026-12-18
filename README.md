@@ -5,7 +5,7 @@
 <img src="assets/header.svg?v=20261216e" width="100%" alt="Ashwin with animated 3D GitHub contribution graph" />
 
 <p>
-<a href="https://shadowlab.online"><img src="https://img.shields.io/badge/WEBSITE-252D40?style=for-the-badge&logo=googlechrome&logoColor=C6F36B" /></a>
+<a href="https://shadowlab.online"><img src="https://img.shields.io/badge/WEBSITE-0d1117?style=for-the-badge&logo=googlechrome&logoColor=C6F36B" /></a>
 <img src="https://komarev.com/ghpvc/?username=ashwin24m&style=for-the-badge&color=53627B&label=PROFILE+VIEWS" />
 </p>
 </div>
@@ -81,10 +81,10 @@ An interactive playground for web experiments and visual explorations.
 <td align="right" valign="middle"><strong>BACKEND & DATA</strong></td>
 <td align="left" valign="middle">
 
-![C#](https://img.shields.io/badge/C%23-252D40?style=for-the-badge&logo=csharp&logoColor=C6F36B)
-![.NET](https://img.shields.io/badge/.NET-252D40?style=for-the-badge&logo=dotnet&logoColor=C6F36B)
-![SQL Server](https://img.shields.io/badge/SQL_Server-252D40?style=for-the-badge&logo=microsoftsqlserver&logoColor=C6F36B)
-![Python](https://img.shields.io/badge/Python-252D40?style=for-the-badge&logo=python&logoColor=C6F36B)
+![C#](https://img.shields.io/badge/C%23-0d1117?style=for-the-badge&logo=csharp&logoColor=C6F36B)
+![.NET](https://img.shields.io/badge/.NET-0d1117?style=for-the-badge&logo=dotnet&logoColor=C6F36B)
+![SQL Server](https://img.shields.io/badge/SQL_Server-0d1117?style=for-the-badge&logo=microsoftsqlserver&logoColor=C6F36B)
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=C6F36B)
 
 </td>
 </tr>
@@ -92,10 +92,10 @@ An interactive playground for web experiments and visual explorations.
 <td align="right" valign="middle"><strong>FRONTEND</strong></td>
 <td align="left" valign="middle">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-252D40?style=for-the-badge&logo=typescript&logoColor=8D7BFF)
-![React](https://img.shields.io/badge/React-252D40?style=for-the-badge&logo=react&logoColor=8D7BFF)
-![Next.js](https://img.shields.io/badge/Next.js-252D40?style=for-the-badge&logo=nextdotjs&logoColor=8D7BFF)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-252D40?style=for-the-badge&logo=tailwindcss&logoColor=8D7BFF)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=8D7BFF)
+![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=8D7BFF)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=8D7BFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=8D7BFF)
 
 </td>
 </tr>
@@ -103,10 +103,10 @@ An interactive playground for web experiments and visual explorations.
 <td align="right" valign="middle"><strong>PLATFORMS & TOOLS</strong></td>
 <td align="left" valign="middle">
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-252D40?style=for-the-badge&logo=postgresql&logoColor=FF795B)
-![Supabase](https://img.shields.io/badge/Supabase-252D40?style=for-the-badge&logo=supabase&logoColor=FF795B)
-![Git](https://img.shields.io/badge/Git-252D40?style=for-the-badge&logo=git&logoColor=FF795B)
-![Vercel](https://img.shields.io/badge/Vercel-252D40?style=for-the-badge&logo=vercel&logoColor=FF795B)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=FF795B)
+![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=FF795B)
+![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=FF795B)
+![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=FF795B)
 
 </td>
 </tr>
@@ -122,19 +122,19 @@ An interactive playground for web experiments and visual explorations.
 <tr>
 <td align="center" valign="middle" width="50%">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ashwin24m&show_icons=true&hide_border=true&bg_color=171D2B&title_color=C6F36B&text_color=B8C0D0&icon_color=FF795B&ring_color=8D7BFF" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ashwin24m&show_icons=true&hide_border=true&bg_color=0d1117&title_color=C6F36B&text_color=B8C0D0&icon_color=FF795B&ring_color=8D7BFF" alt="GitHub statistics" />
 
 </td>
 <td align="center" valign="middle" width="50%">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashwin24m&layout=compact&hide_border=true&bg_color=171D2B&title_color=C6F36B&text_color=B8C0D0" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashwin24m&layout=compact&hide_border=true&bg_color=0d1117&title_color=C6F36B&text_color=B8C0D0" alt="Most used languages" />
 
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center">
 
-<img src="https://streak-stats.demolab.com?user=ashwin24m&hide_border=true&background=171D2B&ring=C6F36B&fire=FF795B&currStreakLabel=C6F36B&sideLabels=B8C0D0&currStreakNum=F5F6F2&sideNums=F5F6F2&dates=8B95A8" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=ashwin24m&hide_border=true&background=0d1117&ring=C6F36B&fire=FF795B&currStreakLabel=C6F36B&sideLabels=B8C0D0&currStreakNum=F5F6F2&sideNums=F5F6F2&dates=8B95A8" alt="GitHub contribution streak" />
 
 </td>
 </tr>
