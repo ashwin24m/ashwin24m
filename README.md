@@ -5,7 +5,7 @@
 <img src="assets/header.svg?v=20261216e" width="100%" alt="Ashwin with animated 3D GitHub contribution graph" />
 
 <p>
-<a href="https://github.com/ashwin24m"><img src="https://img.shields.io/badge/GITHUB-ashwin24m-252D40?style=for-the-badge&logo=github&logoColor=C6F36B" /></a>
+<a href="https://shadowlab.online"><img src="https://img.shields.io/badge/WEBSITE-SHADOWLAB-252D40?style=for-the-badge&logo=googlechrome&logoColor=C6F36B" /></a>
 <img src="https://komarev.com/ghpvc/?username=ashwin24m&style=for-the-badge&color=53627B&label=PROFILE+VIEWS" />
 </p>
 </div>
