@@ -26,9 +26,6 @@ I like understanding how systems work, making useful things, and occasionally ex
 A selection of things I've created.
 
 <div align="center">
-<table>
-<tr>
-<td width="50%" align="center" valign="middle">
 
 ### PhotoBox
 
@@ -36,19 +33,11 @@ Private event photo sharing. Create galleries and collect photos from guests.
 
 [Visit PhotoBox ↗](https://photobox.shadowlab.online)
 
-</td>
-<td width="50%" align="center" valign="middle">
-
 ### PDF Tools
 
 A toolkit for PDF conversion, compression, protection and OCR.
 
 [View PDF Tools ↗](https://github.com/ashwin24m/pdf_tools)
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="middle">
 
 ### Arivu AI
 
@@ -56,18 +45,11 @@ A student learning assistant for lesson-related questions in Kannada and English
 
 [Visit Arivu AI ↗](https://arivu.shadowlab.online)
 
-</td>
-<td width="50%" align="center" valign="middle">
-
 ### ShadowLab Lab
 
 An interactive playground for web experiments and visual explorations.
 
 [Visit ShadowLab Lab ↗](https://lab.shadowlab.online)
-
-</td>
-</tr>
-</table>
 
 **[Explore more builds →](https://shadowlab.online/websites)**
 </div>
@@ -118,27 +100,10 @@ An interactive playground for web experiments and visual explorations.
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" valign="middle" width="50%">
-
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=ashwin24m&show_icons=true&hide_border=true&bg_color=0d1117&title_color=C6F36B&text_color=B8C0D0&icon_color=FF795B&ring_color=8D7BFF" alt="GitHub statistics" />
-
-</td>
-<td align="center" valign="middle" width="50%">
-
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashwin24m&layout=compact&hide_border=true&bg_color=0d1117&title_color=C6F36B&text_color=B8C0D0" alt="Most used languages" />
 
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-
 <img src="https://streak-stats.demolab.com?user=ashwin24m&hide_border=true&background=0d1117&ring=C6F36B&fire=FF795B&currStreakLabel=C6F36B&sideLabels=B8C0D0&currStreakNum=F5F6F2&sideNums=F5F6F2&dates=8B95A8" alt="GitHub contribution streak" />
-
-</td>
-</tr>
-</table>
 
 </div>
 
