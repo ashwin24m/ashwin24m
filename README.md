@@ -27,11 +27,18 @@ A selection of things I've created.
 
 <div align="center">
 
+<table>
+<tr>
+<td width="50%" align="center" valign="top" bgcolor="#0d1117">
+
 ### PhotoBox
 
 Private event photo sharing. Create galleries and collect photos from guests.
 
 [Visit PhotoBox ↗](https://photobox.shadowlab.online)
+
+</td>
+<td width="50%" align="center" valign="top" bgcolor="#0d1117">
 
 ### PDF Tools
 
@@ -39,17 +46,29 @@ A toolkit for PDF conversion, compression, protection and OCR.
 
 [View PDF Tools ↗](https://github.com/ashwin24m/pdf_tools)
 
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top" bgcolor="#0d1117">
+
 ### Arivu AI
 
 A student learning assistant for lesson-related questions in Kannada and English.
 
 [Visit Arivu AI ↗](https://arivu.shadowlab.online)
 
+</td>
+<td width="50%" align="center" valign="top" bgcolor="#0d1117">
+
 ### ShadowLab Lab
 
 An interactive playground for web experiments and visual explorations.
 
 [Visit ShadowLab Lab ↗](https://lab.shadowlab.online)
+
+</td>
+</tr>
+</table>
 
 **[Explore more builds →](https://shadowlab.online/websites)**
 </div>
@@ -58,41 +77,26 @@ An interactive playground for web experiments and visual explorations.
 
 <div align="center">
 
-<table>
-<tr>
-<td align="right" valign="middle"><strong>BACKEND & DATA</strong></td>
-<td align="left" valign="middle">
+**BACKEND & DATA**
 
 ![C#](https://img.shields.io/badge/C%23-0d1117?style=for-the-badge&logo=csharp&logoColor=C6F36B)
 ![.NET](https://img.shields.io/badge/.NET-0d1117?style=for-the-badge&logo=dotnet&logoColor=C6F36B)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-0d1117?style=for-the-badge&logo=microsoftsqlserver&logoColor=C6F36B)
 ![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=C6F36B)
 
-</td>
-</tr>
-<tr>
-<td align="right" valign="middle"><strong>FRONTEND</strong></td>
-<td align="left" valign="middle">
+**FRONTEND**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=8D7BFF)
 ![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=8D7BFF)
 ![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=8D7BFF)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=8D7BFF)
 
-</td>
-</tr>
-<tr>
-<td align="right" valign="middle"><strong>PLATFORMS & TOOLS</strong></td>
-<td align="left" valign="middle">
+**PLATFORMS & TOOLS**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=FF795B)
 ![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=FF795B)
 ![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=FF795B)
 ![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=FF795B)
-
-</td>
-</tr>
-</table>
 
 </div>
 
