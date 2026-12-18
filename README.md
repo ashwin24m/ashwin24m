@@ -76,13 +76,32 @@ An interactive playground for web experiments and visual explorations.
 ## My toolkit
 
 <div align="center">
+<table border="0" cellpadding="8" cellspacing="0">
+<tr bgcolor="#0d1117">
+<td align="right" valign="middle" bgcolor="#0d1117"><strong>BACKEND & DATA</strong></td>
+<td align="left" valign="middle" bgcolor="#0d1117">
 
-**BACKEND & DATA** &nbsp; ![C#](https://img.shields.io/badge/C%23-0d1117?style=for-the-badge&logo=csharp&logoColor=C6F36B) ![.NET](https://img.shields.io/badge/.NET-0d1117?style=for-the-badge&logo=dotnet&logoColor=C6F36B) ![SQL Server](https://img.shields.io/badge/SQL_Server-0d1117?style=for-the-badge&logo=microsoftsqlserver&logoColor=C6F36B) ![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=C6F36B)
+![C#](https://img.shields.io/badge/C%23-0d1117?style=for-the-badge&logo=csharp&logoColor=C6F36B) ![.NET](https://img.shields.io/badge/.NET-0d1117?style=for-the-badge&logo=dotnet&logoColor=C6F36B) ![SQL Server](https://img.shields.io/badge/SQL_Server-0d1117?style=for-the-badge&logo=microsoftsqlserver&logoColor=C6F36B) ![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=C6F36B)
 
-**FRONTEND** &nbsp; ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=8D7BFF) ![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=8D7BFF) ![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=8D7BFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=8D7BFF)
+</td>
+</tr>
+<tr bgcolor="#0d1117">
+<td align="right" valign="middle" bgcolor="#0d1117"><strong>FRONTEND</strong></td>
+<td align="left" valign="middle" bgcolor="#0d1117">
 
-**PLATFORMS & TOOLS** &nbsp; ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=FF795B) ![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=FF795B) ![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=FF795B) ![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=FF795B)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=8D7BFF) ![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=8D7BFF) ![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=8D7BFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=8D7BFF)
 
+</td>
+</tr>
+<tr bgcolor="#0d1117">
+<td align="right" valign="middle" bgcolor="#0d1117"><strong>PLATFORMS & TOOLS</strong></td>
+<td align="left" valign="middle" bgcolor="#0d1117">
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=FF795B) ![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=FF795B) ![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=FF795B) ![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=FF795B)
+
+</td>
+</tr>
+</table>
 </div>
 
 ## GitHub activity
