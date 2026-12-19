@@ -13,6 +13,7 @@ OUTPUT = ROOT / "assets" / "header.svg"
 NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", NS)
 
+
 def contribution_stats():
     token = os.environ.get("GITHUB_TOKEN", "")
     login = os.environ.get("USERNAME", "")
